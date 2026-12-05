@@ -108,8 +108,8 @@
       "warnings": []
     },
     "openai": {
-      "count": 24,
-      "sha256": "f0967a4c4bc98e7356a1be13f79571c0ed7952de9535859c9678ff8b52cf17c5",
+      "count": 28,
+      "sha256": "f39b2c49fb6cfd5adac7835a864af346a5fc2f3704033f74fc561988fa762ff9",
       "warnings": []
     },
     "claude": {
