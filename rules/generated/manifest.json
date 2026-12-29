@@ -12,8 +12,8 @@
       "warnings": []
     },
     "youtube": {
-      "count": 178,
-      "sha256": "66829c3ff449b64ba105c0d07f1794b80cadc73f73c9ff3875d4afeed99d3926",
+      "count": 193,
+      "sha256": "26cd17c8d7adb67dfbea014ccdb0fcfdabde315b701f691c1db00877db140261",
       "warnings": []
     },
     "primevideo": {
@@ -118,8 +118,8 @@
       "warnings": []
     },
     "gemini": {
-      "count": 61,
-      "sha256": "3e7c4852aecd00dcb84d50ebf9ebdfe79e03633db743f36a551bef5cfb754f3b",
+      "count": 63,
+      "sha256": "a1264be5dba746286e2044cfd87219765610e96909ce62e82b6e3e54eb209155",
       "warnings": []
     },
     "githubcopilot": {
